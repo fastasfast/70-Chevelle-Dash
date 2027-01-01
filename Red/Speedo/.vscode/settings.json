@@ -1,0 +1,18 @@
+{
+  "idf.flashType": "UART",
+  "idf.portWin": "COM12",
+  "idf.adapterTargetName": "esp32p4",
+  "idf.openOcdConfigs": [
+    "board/esp32p4-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32p4"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Espressif\\tools\\riscv32-esp-elf\\esp-14.2.0_20250730\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+    "--compile-commands-dir=e:\\Dash Work\\Speedo-Green\\build"
+  ],
+  "idf.currentSetup": "C:\\Users\\Jeff R\\esp\\v5.4.3\\esp-idf"
+}
